@@ -1,0 +1,80 @@
+---
+import { 
+	Container, 
+	Button,
+  TextCardSection,
+	YouTubeEmbedSection, 
+  TextSection } from '@components/odyssey-theme';
+import Layout from '../../layouts/Page.astro';
+import TextAndImageHero from '../../components/sections/heros/TextAndImageHero.astro';
+
+const seo = {
+  title: `Seminar 18 | Seafloor Explorer`,
+  description: `Hydrothermal activity on the seafloor`,
+};
+---
+
+<Layout seo={seo}>
+	<TextSection narrow>
+			<h2>18. Hydrothermal activity on the seafloor </h2>
+      <h4>Live: February 16, 2027 at 15:00 GMT</h4> 
+      Sign up to the mailing list for updates and to register for seminars. Registration link also available in the <a target="_blank" href="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FLondon&showPrint=0&src=Zjk4ZGU5ZGVmNDBhMGNjYTRlNzM1NTQ3ZTNhZmQzYjFhN2U4ZThkYTczMmVlZjZkODIwYTQ0NzQxNDBjNjMzY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23ad1457https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Europe%2FLondon&showPrint=0&mode=AGENDA&src=Zjk4ZGU5ZGVmNDBhMGNjYTRlNzM1NTQ3ZTNhZmQzYjFhN2U4ZThkYTczMmVlZjZkODIwYTQ0NzQxNDBjNjMzY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23ad1457">calendar</a>.
+      <p>*** Recordings to be uploaded after the live seminar ***</p>
+    </TextSection>
+
+   <TextSection narrow>
+    <h3>Title 1</h3>
+    <h4><a target="_blank" href="website">Author 1</a>, Affliation</h4>
+    <!-- <p>
+      <em>Abstract:</em> Lorem Ipsum 
+    </p> -->
+    <!-- <YouTubeEmbedSection url="https://www.youtube.com/watch?v=hoBybmiXkzs" rounded/> -->
+
+    <p></p>
+    
+    <h3>Title 2</h3>
+    <h4><a target="_blank" href="website">Author 2</a>, Affliation</h4>
+    <!-- <p>
+      <em>Abstract:</em> Lorem Ipsum 
+    </p> -->
+    <!-- <YouTubeEmbedSection url="https://www.youtube.com/watch?v=hoBybmiXkzs" rounded/> -->
+
+    <p></p>
+
+  </TextSection>
+
+      <!-- <TextAndImageHero>
+        <div slot="text-container">
+
+        </div>
+        <picture slot="image-container">
+          <YouTubeEmbedSection url="https://www.youtube.com/watch?v=hoBybmiXkzs" rounded/>
+        </picture>
+      </TextAndImageHero> -->
+
+      <TextSection narrow>
+			<div class="cta-buttons__container">
+				<Button href="/">Return Home</Button>
+			</div>
+    </TextSection>
+</Layout>
+
+<style>
+	.cta-buttons__container {
+		display: flex;
+		flex-wrap: wrap;
+	}
+	.cta-buttons__container :global(a) {
+		margin-right: 1rem;
+		margin-bottom: 1rem;
+	}
+	.code-buttons__container {
+		margin: 1rem auto;
+		display: flex;
+		flex-wrap: wrap;
+	}
+	.code-buttons__container > a {
+		margin-right: 1rem;
+		margin-bottom: 1rem;
+	}
+</style>
